@@ -1,3 +1,135 @@
 [
-  {"nama": "Template Keuangan Pribadi", "harga": "Rp25.000", "manfaat": "Catat pemasukan dan pengeluaran dengan mudah", "link": "lynk.id/namaanda", "gambar": "template.jpg"}
+  {
+    "nama": "GuruRuang: Pembuat Soal & Administrasi Guru SD-SMK",
+    "harga": "Rp49.000",
+    "manfaat": "Bantu guru menyiapkan soal dan administrasi (paket 30 hari, 600 kredit)",
+    "link": "https://iswiyanto.lynk.id/p/gururuang-ai",
+    "gambar": "p01.jpg"
+  },
+  {
+    "nama": "GuruRuang: Konverter Word/PDF ke Google Form",
+    "harga": "Rp10.000",
+    "manfaat": "Ubah file Word atau PDF menjadi Google Form",
+    "link": "https://lynk.id/iswiyanto/ereyqyr2l4ro",
+    "gambar": "p02.jpg"
+  },
+  {
+    "nama": "Aplikasi untuk UMKM ku",
+    "harga": "Rp29.000",
+    "manfaat": "Aplikasi pendamping usaha kecil Anda",
+    "link": "https://lynk.id/iswiyanto/nj8x5jz1vnwg",
+    "gambar": "p03.jpg"
+  },
+  {
+    "nama": "Belajar Membaca Jam",
+    "harga": "Rp49.000",
+    "manfaat": "Ajak anak belajar membaca jam",
+    "link": "https://lynk.id/iswiyanto/28vy5oddx4ev",
+    "gambar": "p04.jpg"
+  },
+  {
+    "nama": "Mengenalkan Uang Rupiah kepada Anak",
+    "harga": "Rp49.000",
+    "manfaat": "Ajak anak mengenal uang rupiah",
+    "link": "https://lynk.id/iswiyanto/n2dl1rqgnwdp",
+    "gambar": "p05.jpg"
+  },
+  {
+    "nama": "Mengenal Dolar Singapura",
+    "harga": "Rp149.000",
+    "manfaat": "Belajar mengenal mata uang dolar Singapura",
+    "link": "https://lynk.id/iswiyanto/y51jd1x451y2",
+    "gambar": "p06.jpg"
+  },
+  {
+    "nama": "Belajar Mata Uang China di Toko Yuan",
+    "harga": "Rp49.000",
+    "manfaat": "Belajar mengenal mata uang yuan",
+    "link": "https://lynk.id/iswiyanto/ly47pz09l07o",
+    "gambar": "p07.jpg"
+  },
+  {
+    "nama": "Mengenal Dolar Amerika",
+    "harga": "Rp49.000",
+    "manfaat": "Belajar mengenal mata uang dolar Amerika",
+    "link": "https://lynk.id/iswiyanto/l8go91w3wgp8",
+    "gambar": "p08.jpg"
+  },
+  {
+    "nama": "Belajar Mengenal Angka 1-10",
+    "harga": "Rp49.000",
+    "manfaat": "Untuk anak usia 3-5 tahun",
+    "link": "https://lynk.id/iswiyanto/m1ovenx991xp",
+    "gambar": "p09.jpg"
+  },
+  {
+    "nama": "Belajar Mengenal Huruf A-Z",
+    "harga": "Rp49.000",
+    "manfaat": "Untuk anak usia 5-7 tahun",
+    "link": "https://lynk.id/iswiyanto/2qw2k9eq8l3j",
+    "gambar": "p10.jpg"
+  },
+  {
+    "nama": "Aplikasi Berhitung Anak",
+    "harga": "Rp10.000",
+    "manfaat": "Latihan berhitung untuk anak usia 4-6 tahun",
+    "link": "https://lynk.id/iswiyanto/v71q6wylv1lq",
+    "gambar": "p11.jpg"
+  },
+  {
+    "nama": "Aplikasi Mewarnai Gambar",
+    "harga": "Rp10.000",
+    "manfaat": "Kegiatan mewarnai untuk anak usia 4-6 tahun",
+    "link": "https://lynk.id/iswiyanto/1v6m98lw08x2",
+    "gambar": "p12.jpg"
+  },
+  {
+    "nama": "Aplikasi Tebak Gambar",
+    "harga": "Rp10.000",
+    "manfaat": "Permainan tebak gambar untuk anak usia 4-6 tahun",
+    "link": "https://lynk.id/iswiyanto/9d03x2yx8xzq",
+    "gambar": "p13.jpg"
+  },
+  {
+    "nama": "Mengenal Hewan dari Suaranya",
+    "harga": "Rp29.000",
+    "manfaat": "Ajak anak mengenali hewan lewat suaranya",
+    "link": "https://lynk.id/iswiyanto/0wez9k3n7w3j",
+    "gambar": "p14.jpg"
+  },
+  {
+    "nama": "Belajar Bahasa Inggris Pertama Anak",
+    "harga": "Rp29.000",
+    "manfaat": "Langkah awal anak belajar bahasa Inggris",
+    "link": "https://lynk.id/iswiyanto/52el8vz35rok",
+    "gambar": "p15.jpg"
+  },
+  {
+    "nama": "Perkalian dan Pembagian Ceria",
+    "harga": "Rp29.000",
+    "manfaat": "Latihan perkalian dan pembagian",
+    "link": "https://lynk.id/iswiyanto/0devn49k5qq9",
+    "gambar": "p16.jpg"
+  },
+  {
+    "nama": "Aplikasi Keuangan Keluarga",
+    "harga": "Rp100.000",
+    "manfaat": "Bantu keluarga mencatat keuangan",
+    "link": "https://lynk.id/iswiyanto/88x4golxyjry",
+    "gambar": "p17.jpg"
+  },
+  {
+    "nama": "Pengingat Skincare dan Siklus Haid",
+    "harga": "Rp49.000",
+    "manfaat": "Pengingat pemakaian skincare dan siklus haid",
+    "link": "https://lynk.id/iswiyanto/p9ej8yd5n59m",
+    "gambar": "p18.jpg"
+  },
+  {
+    "nama": "Aplikasi GasFit",
+    "harga": "Rp49.000",
+    "manfaat": "Cek detail GasFit di link bio",
+    "link": "https://lynk.id/iswiyanto/k07mo6l60y07",
+    "gambar": "p19.jpg"
+  }
 ]
