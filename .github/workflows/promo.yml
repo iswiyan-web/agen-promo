@@ -1,0 +1,45 @@
+name: Promo Instagram
+
+on:
+  workflow_dispatch:
+    inputs:
+      posting:
+        description: "Posting ke Instagram?"
+        type: boolean
+        default: false
+  # Aktifkan setelah uji coba berhasil (18.00 WIB):
+  # schedule:
+  #   - cron: "0 11 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  promo:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install google-genai pillow requests
+      - run: python buat_video.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - id: pages
+        uses: actions/deploy-pages@v5
+      - if: github.event_name == 'schedule' || inputs.posting
+        run: python posting.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          VIDEO_URL: ${{ steps.pages.outputs.page_url }}video.mp4?v=${{ github.run_id }}
